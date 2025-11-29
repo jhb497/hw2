@@ -1,0 +1,10 @@
+total 20
+drwx------. 3 ec2-user ec2-user 129 Oct 17 12:41 .
+drwxr-xr-x. 3 root     root      22 Oct 16 21:50 ..
+-rw-------. 1 ec2-user ec2-user 201 Oct 17 12:31 .bash_history
+-rw-r--r--. 1 ec2-user ec2-user  18 Jan 28  2023 .bash_logout
+-rw-r--r--. 1 ec2-user ec2-user 141 Jan 28  2023 .bash_profile
+-rw-r--r--. 1 ec2-user ec2-user 492 Jan 28  2023 .bashrc
+-rw-------. 1 ec2-user ec2-user  20 Oct 17 12:34 .lesshst
+drwx------. 2 ec2-user ec2-user  29 Oct 16 21:50 .ssh
+-rw-r--r--. 1 ec2-user ec2-user   0 Oct 17 12:41 output.txt
